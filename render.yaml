@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: adoption-eval-kit
+    runtime: node
+    plan: free
+    buildCommand: node --test
+    startCommand: node server.mjs
+    healthCheckPath: /
+    envVars:
+      - key: NODE_VERSION
+        value: "22.23.5"
